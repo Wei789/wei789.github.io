@@ -122,7 +122,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
     <div class="stat"><b>14</b><span data-i18n="st_years">年軟體開發，10 年 iOS</span></div>
     <div class="stat"><b>9</b><span data-i18n="st_apps">款上架 App</span></div>
     <div class="stat"><b>56K</b><span data-i18n="st_dl">累積首次下載（App Store Connect）</span></div>
-    <div class="stat"><b>90%+</b><span data-i18n="st_cov">近期專案測試覆蓋率</span></div>
+    <div class="stat"><b>99%</b><span data-i18n="st_cov">CarSpeedTest 測試覆蓋率</span></div>
   </div>
 </section>
 
@@ -135,7 +135,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
         <h3>BabySync+</h3>
         <p data-i18n="app_babysync">寶寶照護紀錄：餵奶、尿布、睡眠、副食品、生長曲線。Widget 一鍵記錄、動態島計時、家人即時同步、訂閱制 Plus。</p>
         <div class="chips"><span class="chip">SwiftUI</span><span class="chip">SwiftData</span><span class="chip">WidgetKit</span><span class="chip">Live Activity</span><span class="chip">Firebase</span><span class="chip">StoreKit 2</span></div>
-        <div class="meta" data-i18n="meta_babysync">2026 · 5 語系 · 1,255 個測試 · 約 3.1 萬行</div>
+        <div class="meta" data-i18n="meta_babysync">2026 · 5 語系 · 842 個測試 · 約 3.1 萬行</div>
         <div class="links"><a href="https://apps.apple.com/tw/app/babysync/id6759586973" target="_blank" rel="noopener">App Store ↗</a></div>
       </div>
     </div>
@@ -155,7 +155,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
         <h3>CarSpeedTest</h3>
         <p data-i18n="app_carspeedtest">GPS 零百加速計時：起步自動計時、速度曲線、iCloud 同步紀錄。2020 年上架維護至今。</p>
         <div class="chips"><span class="chip">UIKit</span><span class="chip">Combine</span><span class="chip">Core Location</span><span class="chip">AdMob</span></div>
-        <div class="meta" data-i18n="meta_carspeedtest">累積下載 54,968 · 175 個地區 · 188 個測試、覆蓋率 99.4%</div>
+        <div class="meta" data-i18n="meta_carspeedtest">累積下載 54,968 · 175 個地區 · 326 個測試、覆蓋率 99.5%</div>
         <div class="links"><a href="https://apps.apple.com/tw/app/carspeedtest/id1539375221" target="_blank" rel="noopener">App Store ↗</a></div>
       </div>
     </div>
@@ -165,7 +165,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
         <h3>RainWay <span class="muted" style="font-weight:500" data-i18n="rainway_name">通勤知雨</span></h3>
         <p data-i18n="app_rainway">多站點通勤降雨機率與帶傘建議，主畫面與 Widget 一眼看完。無後端、不需 GPS 權限。</p>
         <div class="chips"><span class="chip">SwiftUI</span><span class="chip">WidgetKit</span><span class="chip">WeatherKit</span><span class="chip">MapKit</span></div>
-        <div class="meta" data-i18n="meta_rainway">2026 · 235 個測試、覆蓋率 94.7%</div>
+        <div class="meta" data-i18n="meta_rainway">2026 · 230 個測試</div>
         <div class="links"><a href="https://apps.apple.com/tw/app/id6830084326" target="_blank" rel="noopener">App Store ↗</a></div>
       </div>
     </div>
@@ -226,7 +226,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
   <h2 data-i18n="ai_h">開發方式</h2>
   <div class="steps">
     <div class="step"><span class="n">1</span><h3 data-i18n="ai1_h">經驗寫成規範</h3><p data-i18n="ai1_p">架構、分支流程、合併條件（可編譯、測試全過、文件更新）與程式碼準則依十年經驗訂定，寫進每個專案的 CLAUDE.md。</p></div>
-    <div class="step"><span class="n">2</span><h3 data-i18n="ai2_h">規格先行、測試依需求</h3><p data-i18n="ai2_p">新功能先寫規格或 OpenSpec 提案，再依規格實作。測試依需求撰寫，而不是照程式的輸出反推，覆蓋率 90% 以上。</p></div>
+    <div class="step"><span class="n">2</span><h3 data-i18n="ai2_h">規格先行、測試依需求</h3><p data-i18n="ai2_p">新功能先寫規格或 OpenSpec 提案，再依規格實作。測試依需求撰寫，而不是照程式的輸出反推，覆蓋率目標 90% 以上。</p></div>
     <div class="step"><span class="n">3</span><h3 data-i18n="ai3_h">獨立 Code Review</h3><p data-i18n="ai3_p">實作完在新的 session 做 code review，對照規格確認功能都做到，不讓實作者自己驗自己。另外用自訂的 Claude Code skill 專找空值、網路失敗、同時操作這類容易漏掉的情況；找到的問題先實際重現，確認會發生才修。</p></div>
     <div class="step"><span class="n">4</span><h3 data-i18n="ai4_h">上架流程化</h3><p data-i18n="ai4_p">自訂 skills 掃描專案，產出多語系文案、關鍵字、隱私權標籤、年齡分級與審核備註，以及隱私權政策與支援頁；截圖直接用 App 的真實畫面渲染。fastlane 一鍵上傳。</p></div>
   </div>
@@ -289,17 +289,17 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
     hero_name:"",
     hero_lead:"10 years of iOS experience across many kinds of apps. Outside work, I turn everyday needs into apps, and 9 of them are now on the App Store. As AI changes how software gets written, I have kept learning how to work with it to shorten development time, while setting architecture and testing standards, clarifying requirements and verifying the result so the code stays solid and meets the requirements.",
     cta_apps:"Apps on the App Store", cta_mail:"Email me",
-    st_years:"years in software, 10 in iOS", st_apps:"apps shipped", st_dl:"lifetime downloads (App Store Connect)", st_cov:"test coverage on recent projects",
+    st_years:"years in software, 10 in iOS", st_apps:"apps shipped", st_dl:"lifetime downloads (App Store Connect)", st_cov:"CarSpeedTest test coverage",
     apps_h:"Shipped apps",
     app_babysync:"Baby-care tracker: feeds, diapers, sleep, solids, growth charts. One-tap widget logging, Dynamic Island timers, real-time family sync, Plus subscription.",
-    meta_babysync:"2026 · 5 languages · 1,255 tests · ~31K lines",
+    meta_babysync:"2026 · 5 languages · 842 tests · ~31K lines",
     app_wealthpoise:"Portfolio rebalancing: TW/US/HK/JP stocks and ETFs, two rebalancing modes, 7 currencies, monthly net-worth snapshots, drift alerts, iCloud sync.",
     meta_wealthpoise:"2026 · 4 languages · v1.0 → v3.6",
     app_carspeedtest:"GPS 0–100 km/h timer: auto start on launch, speed curve, iCloud-synced history. Live since 2020 and still maintained.",
-    meta_carspeedtest:"54,968 downloads · 175 regions · 188 tests, 99.4% coverage",
+    meta_carspeedtest:"54,968 downloads · 175 regions · 326 tests, 99.5% coverage",
     rainway_name:"",
     app_rainway:"Rain probability and umbrella advice for every stop on your commute, at a glance in the app and widget. No backend, no GPS permission.",
-    meta_rainway:"2026 · 235 tests, 94.7% coverage",
+    meta_rainway:"2026 · 230 tests",
     babycam_name:"",
     app_babycam:"Turns two iPhones or iPads into a baby unit and a parent unit. Video and audio stay peer-to-peer on the same Wi-Fi or hotspot, with no server and no account. Picture-in-picture, push-to-talk, sound and disconnect alerts.",
     meta_babycam:"2026 · encrypted pairing · 415 tests",
@@ -313,7 +313,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
     meta_calcfx:"2024 · 7 languages",
     ai_h:"How I work",
     ai1_h:"Experience, written down as rules", ai1_p:"Architecture, branching, merge gates (builds, all tests pass, docs updated) and code standards come from ten years of practice and live in each project's CLAUDE.md.",
-    ai2_h:"Spec first, tests from requirements", ai2_p:"New features start as a spec or OpenSpec proposal and are built to that spec. Tests are written from the requirements, not reverse-engineered from the code's output, with 90%+ coverage.",
+    ai2_h:"Spec first, tests from requirements", ai2_p:"New features start as a spec or OpenSpec proposal and are built to that spec. Tests are written from the requirements, not reverse-engineered from the code's output, with a 90%+ coverage target.",
     ai3_h:"Independent code review", ai3_p:"After implementation, a fresh session reviews the code against the spec, so the implementer never checks its own work. Custom Claude Code skills also look for easy-to-miss cases such as empty values, network failures and concurrent actions; each issue is reproduced first and fixed only once it is confirmed.",
     ai4_h:"A repeatable release process", ai4_p:"Custom skills scan each project and produce localized metadata, keywords, privacy labels, age rating and review notes, plus privacy and support pages; screenshots are rendered from the app's real views. fastlane uploads it all in one command.",
     exp_h:"Experience",
