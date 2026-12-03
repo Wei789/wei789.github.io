@@ -84,7 +84,7 @@ h3{font-size:17px;margin:0 0 4px}
 .job ul{margin:6px 0 0;padding-left:18px;color:var(--fg2);font-size:14.5px}
 .job li{margin-bottom:2px}
 .skills{display:grid;gap:12px;grid-template-columns:1fr}
-@media(min-width:720px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.skill.wide{grid-column:1/-1}}
+@media(min-width:720px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .skill{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .skill h3{font-size:14px;color:var(--fg2);text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px}
 footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--fg2);font-size:14px}
@@ -246,13 +246,10 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
 <section class="wrap" id="skills">
   <h2 data-i18n="sk_h">技能</h2>
   <div class="skills">
-    <div class="skill"><h3 data-i18n="sk1_h">語言與架構</h3>Swift、async/await、Combine、RxSwift；MVVM / MVVM-C、The Composable Architecture、依賴注入（Swinject）</div>
-    <div class="skill"><h3 data-i18n="sk2_h">UI 與系統整合</h3>SwiftUI、UIKit（Storyboard／純程式碼 Auto Layout）、Observation、Swift Charts；WidgetKit、Live Activity、AppIntents、UserNotifications、BackgroundTasks</div>
-    <div class="skill"><h3 data-i18n="sk3_h">資料與網路</h3>SwiftData、Core Data、CloudKit、Firebase（Auth、Firestore、Storage）、Moya、SDWebImage、WebRTC、Network framework、CryptoKit</div>
-    <div class="skill"><h3 data-i18n="sk4_h">裝置與媒體</h3>Core Location、CoreMotion、MapKit、WeatherKit、Core Bluetooth、HealthKit、AVFoundation</div>
-    <div class="skill"><h3 data-i18n="sk5_h">變現與帳號</h3>StoreKit 2 訂閱、Sign in with Apple、Google Mobile Ads、UMP、App Tracking Transparency</div>
-    <div class="skill"><h3 data-i18n="sk6_h">測試與品質</h3>Swift Testing、XCTest、SwiftLint、Firebase Crashlytics</div>
-    <div class="skill wide"><h3 data-i18n="sk7_h">開發工具與上架</h3>Xcode、Git、SPM、CocoaPods；fastlane、Jenkins CI/CD</div>
+    <div class="skill"><h3 data-i18n="sk1_h">語言與架構</h3>Swift · async/await · Combine · RxSwift · MVVM · TCA</div>
+    <div class="skill"><h3 data-i18n="sk2_h">畫面與系統功能</h3>SwiftUI · UIKit · WidgetKit · Live Activity · Core Location · Core Bluetooth · HealthKit</div>
+    <div class="skill"><h3 data-i18n="sk3_h">資料與服務</h3>SwiftData · CloudKit · Firebase · WebRTC · StoreKit 2</div>
+    <div class="skill"><h3 data-i18n="sk4_h">測試與上架</h3>Swift Testing · XCTest · fastlane · Jenkins</div>
   </div>
 </section>
 
@@ -306,7 +303,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
     j5_h:"TPIsoftware · Software Engineer", j5_1:"FarEasTone Health+: HealthKit and Google Fit integration, push, Core Bluetooth health devices", j5_2:"Kinmen food guide (Facebook SDK, Google Maps SDK); Fubon insurance tablet apps (Xamarin + C#)",
     j6_h:"Migo · Backend Engineer", j6_1:"E-commerce marketing analytics: ASP.NET Web API 2, Quartz.NET, Entity Framework 6, MSSQL, MongoDB",
     j7_h:"SYSTEX · Software Engineer", j7_1:"Banking and wealth-management systems (C#, Java)",
-    sk_h:"Skills", sk1_h:"Language & architecture", sk2_h:"UI & system integration", sk3_h:"Data & networking", sk4_h:"Device & media", sk5_h:"Monetization & accounts", sk6_h:"Testing & quality", sk7_h:"Tooling & release",
+    sk_h:"Skills", sk1_h:"Language & architecture", sk2_h:"UI & system features", sk3_h:"Data & services", sk4_h:"Testing & release",
     ct_h:"Contact", ct_lead:"Open to iOS roles and freelance app projects.",
     ft_note:"Figures from App Store Connect, November 2026."
   };
