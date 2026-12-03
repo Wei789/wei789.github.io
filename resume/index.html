@@ -56,7 +56,8 @@ h3{font-size:17px;margin:0 0 4px}
 .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
 .btn:hover{text-decoration:none;transform:translateY(-1px)}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:36px}
-@media(min-width:720px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat:last-child{grid-column:1/-1}
+@media(min-width:720px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat:last-child{grid-column:auto}}
 .stat{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
 .stat b{display:block;font-size:28px;letter-spacing:-.5px;line-height:1.1}
 .stat span{font-size:13px;color:var(--fg2)}
@@ -122,7 +123,6 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
     <div class="stat"><b>14</b><span data-i18n="st_years">年軟體開發，10 年 iOS</span></div>
     <div class="stat"><b>9</b><span data-i18n="st_apps">款上架 App</span></div>
     <div class="stat"><b>56K</b><span data-i18n="st_dl">累積首次下載（App Store Connect）</span></div>
-    <div class="stat"><b>99%</b><span data-i18n="st_cov">CarSpeedTest 測試覆蓋率</span></div>
   </div>
 </section>
 
@@ -289,7 +289,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-cont
     hero_name:"",
     hero_lead:"10 years of iOS experience across many kinds of apps. Outside work, I turn everyday needs into apps, and 9 of them are now on the App Store. As AI changes how software gets written, I have kept learning how to work with it to shorten development time, while setting architecture and testing standards, clarifying requirements and verifying the result so the code stays solid and meets the requirements.",
     cta_apps:"Apps on the App Store", cta_mail:"Email me",
-    st_years:"years in software, 10 in iOS", st_apps:"apps shipped", st_dl:"lifetime downloads (App Store Connect)", st_cov:"CarSpeedTest test coverage",
+    st_years:"years in software, 10 in iOS", st_apps:"apps shipped", st_dl:"lifetime downloads (App Store Connect)",
     apps_h:"Shipped apps",
     app_babysync:"Baby-care tracker: feeds, diapers, sleep, solids, growth charts. One-tap widget logging, Dynamic Island timers, real-time family sync, Plus subscription.",
     meta_babysync:"2026 · 5 languages · 842 tests · ~31K lines",
